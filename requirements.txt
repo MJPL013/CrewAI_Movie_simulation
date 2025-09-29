@@ -1,0 +1,8 @@
+crewai
+crewai-tools
+langchain
+langchain-google-genai
+langchain-community
+pydantic
+pyyaml
+python-dotenv
