@@ -4,7 +4,7 @@ Multi-agent system using CrewAI to automate film pre-visualization through itera
 
 ---
 
-## Overview
+## Overview.
 
 This system translates a director's creative vision into technically feasible storyboard sequences through collaboration between specialized AI agents:
 
