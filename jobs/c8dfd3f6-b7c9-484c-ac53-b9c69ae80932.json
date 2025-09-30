@@ -1,0 +1,61 @@
+{
+  "job_id": "c8dfd3f6-b7c9-484c-ac53-b9c69ae80932",
+  "status": "completed",
+  "creative_prompt": "Two people talking in a cafe",
+  "max_iterations": 2,
+  "llm_provider": "local_llm",
+  "created_at": "2025-09-30T13:40:42.719239",
+  "current_iteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "creative_score": null,
+      "technical_score": 8,
+      "creative_approved": false,
+      "technical_approved": false
+    },
+    {
+      "iteration": 2,
+      "creative_score": null,
+      "technical_score": 5,
+      "creative_approved": false,
+      "technical_approved": false
+    }
+  ],
+  "result": {
+    "creative_brief": "{\n  \"feasibility_score\": 5,\n  \"approved\": false,\n  \"constraints_flagged\": [\"Camera/Equipment Requirements\", \"Location/Set Complexity\"],\n  \"alternative_suggestions\": [\"Consider alternative camera angles or lighting setups to achieve a similar atmosphere on location\"]\n}",
+    "storyboard": {
+      "storyboard": [
+        {
+          "shot_number": "001",
+          "shot_type": "Wide Shot",
+          "framing_description": "Two people in cafe",
+          "action_description": "Characters talking",
+          "camera_movement": "Static",
+          "duration_seconds": 5,
+          "visual_notes": "Natural lighting"
+        },
+        {
+          "shot_number": "002",
+          "shot_type": "Close-up",
+          "framing_description": "Character face",
+          "action_description": "Reaction shot",
+          "camera_movement": "Static",
+          "duration_seconds": 3,
+          "visual_notes": "Soft focus"
+        }
+      ],
+      "metadata": {
+        "total_shots": 2,
+        "raw_output": "{\n  \"feasibility_score\": 9,\n  \"approved\": true,\n  \"constraints_flagged\": [],\n  \"alternative_suggestions\": [\"Consider using drone shots to capture the cityscape at night for a more dynamic perspective."
+      }
+    },
+    "total_iterations": 2,
+    "final_creative_score": null,
+    "final_technical_score": 5,
+    "approved": false,
+    "output_directory": "outputs\\previs_20250930_135356"
+  },
+  "error": null,
+  "updated_at": "2025-09-30T13:53:56.287270"
+}

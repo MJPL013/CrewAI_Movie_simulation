@@ -1,0 +1,54 @@
+{
+  "job_id": "faf28f90-808d-46e6-b494-ec537150986e",
+  "status": "completed",
+  "creative_prompt": "Two people talking in a cafe",
+  "max_iterations": 2,
+  "llm_provider": "gemini",
+  "created_at": "2025-09-30T11:45:10.597031",
+  "current_iteration": 1,
+  "iterations": [
+    {
+      "iteration": 1,
+      "creative_score": null,
+      "technical_score": 8,
+      "creative_approved": true,
+      "technical_approved": true
+    }
+  ],
+  "result": {
+    "creative_brief": "{\n  \"feasibility_score\": 8,\n  \"approved\": true,\n  \"constraints_flagged\": [\n    \"Set Scale & Negative Space: Achieving the required visual scale for Shots 001 and 006 mandates either a very large, expensive soundstage build or significant reliance on digital set extensions/matte painting.\",\n    \"VFX Complexity: Shots 004 and 005 require high-end, complex compositing to blend the 'impossibly saturated' nebula light seamlessly with practical on-set lighting interaction, demanding substantial VFX pipeline time.\",\n    \"Lighting Rigging: The requirement for absolute black velvet shadows juxtaposed with extreme directional sources demands meticulous C-stands/flagging work and high-output, precisely controlled HMIs or specialized LED panels, slowing down lighting setup.\"\n  ],\n  \"alternative_suggestions\": [\n    \"To mitigate Set Scale costs: Focus practical construction on the immediate foreground/console area. Use high-quality projection mapping onto cycloramas or carefully crafted set extensions (forced perspective) for the background architecture in wide shots, rather than building the entire dome structure.\",\n    \"To streamline VFX: Pre-visualize the exact color data and falloff map for the Aether Scar manifestation in pre-production. Lock this down so that the on-set lighting (Shot 005) is primarily used to illuminate Elias, with the nebula light delivered entirely via VFX layer, ensuring consistency across the crucial short sequence.\"\n  ]\n}",
+    "storyboard": {
+      "storyboard": [
+        {
+          "shot_number": "001",
+          "shot_type": "Wide Shot",
+          "framing_description": "Two people in cafe",
+          "action_description": "Characters talking",
+          "camera_movement": "Static",
+          "duration_seconds": 5,
+          "visual_notes": "Natural lighting"
+        },
+        {
+          "shot_number": "002",
+          "shot_type": "Close-up",
+          "framing_description": "Character face",
+          "action_description": "Reaction shot",
+          "camera_movement": "Static",
+          "duration_seconds": 3,
+          "visual_notes": "Soft focus"
+        }
+      ],
+      "metadata": {
+        "total_shots": 2,
+        "raw_output": "{\n  \"feasibility_score\": 8,\n  \"approved\": true,\n  \"constraints_flagged\": [\n    \"Extreme rigging complexity and safety management required for vertical shots (Shot 003) within a confined tower structur"
+      }
+    },
+    "total_iterations": 1,
+    "final_creative_score": null,
+    "final_technical_score": 8,
+    "approved": true,
+    "output_directory": "outputs\\previs_20250930_114624"
+  },
+  "error": null,
+  "updated_at": "2025-09-30T11:46:24.904529"
+}

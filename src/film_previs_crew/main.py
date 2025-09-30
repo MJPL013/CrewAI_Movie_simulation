@@ -63,9 +63,33 @@ class WorkflowManager:
         logger.info(f"STAGE: Storyboard Generation - Iteration {self.context.iteration_count + 1}")
         logger.info("="*80)
         
-        result = self.crew_instance.kickoff(  # Changed
-            inputs={'creative_brief': self.context.creative_brief}
-        )
+        # Build input with feedback history
+        inputs = {'creative_brief': self.context.creative_brief}
+        
+        # Add feedback from previous iteration
+        if self.context.feedback_history:
+            last_feedback = self.context.feedback_history[-1]
+            
+            feedback_text = "REVISION REQUIRED based on previous iteration:\n\n"
+            feedback_text += f"Creative Review (Score: {last_feedback.creative_review.get('creative_score')}/10):\n"
+            
+            for note in last_feedback.creative_review.get('revision_notes', []):
+                feedback_text += f"- {note}\n"
+            
+            feedback_text += f"\nTechnical Review (Score: {last_feedback.technical_review.get('feasibility_score')}/10):\n"
+            
+            for constraint in last_feedback.technical_review.get('constraints_flagged', []):
+                feedback_text += f"- {constraint}\n"
+            
+            for suggestion in last_feedback.technical_review.get('alternative_suggestions', []):
+                feedback_text += f"- SUGGESTION: {suggestion}\n"
+            
+            inputs['feedback'] = feedback_text
+            
+            logger.info("Incorporating feedback:")
+            logger.info(feedback_text[:200] + "...")
+        
+        result = self.crew_instance.kickoff(inputs=inputs)
         
         storyboard = self._parse_storyboard(str(result))
         self.context.update_storyboard(storyboard)

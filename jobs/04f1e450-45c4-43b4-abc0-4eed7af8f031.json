@@ -1,0 +1,13 @@
+{
+  "job_id": "04f1e450-45c4-43b4-abc0-4eed7af8f031",
+  "status": "running",
+  "creative_prompt": "Two people talking in a cafe",
+  "max_iterations": 2,
+  "llm_provider": "local_llm",
+  "created_at": "2025-09-30T12:56:49.178735",
+  "current_iteration": 0,
+  "iterations": [],
+  "result": null,
+  "error": null,
+  "updated_at": "2025-09-30T12:56:49.190420"
+}

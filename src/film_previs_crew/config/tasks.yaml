@@ -25,6 +25,11 @@ storyboard_generation_task:
     - Duration Estimate (seconds)
     - Visual Notes (lighting, color, mood)
     
+    IMPORTANT: If 'feedback' is provided in the input, this is a REVISION.
+    You must address the specific issues mentioned in the feedback while 
+    maintaining the core creative vision. Do not generate an entirely new 
+    storyboard - refine the existing approach based on the notes.
+    
     Output ONLY valid JSON following this exact format:
     {
       "storyboard": [
@@ -38,7 +43,10 @@ storyboard_generation_task:
           "visual_notes": "lighting and mood notes"
         }
       ],
-      "metadata": {"total_shots": 5}
+      "metadata": {
+        "total_shots": 5,
+        "revision_notes": "what was changed based on feedback"
+      }
     }
     
     Generate 5-8 shots depending on scene complexity.
