@@ -1,0 +1,50 @@
+# Core CrewAI dependencies
+crewai>=0.28.0
+crewai-tools>=0.2.0
+
+# LangChain
+langchain>=0.1.0
+langchain-google-genai>=0.0.6
+langchain-community>=0.0.20
+
+# Data validation and configuration
+pydantic>=2.0.0
+pydantic-settings>=2.1.0
+pyyaml>=6.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# FastAPI and web server
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+
+# MCP (Model Context Protocol) - NEW
+mcp>=1.0.0
+httpx>=0.27.0
+aiofiles>=23.0.0
+
+# Async support
+asyncio>=3.4.3
+aiohttp>=3.9.0
+
+# Database (optional - for production)
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+
+# Caching (optional)
+redis>=5.0.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Logging and monitoring
+colorlog>=6.7.0
+
+# Utilities
+python-dateutil>=2.8.2

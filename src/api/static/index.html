@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Film Pre-Visualization Generator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Film Pre-Visualization Generator</h1>
+            <p>AI-powered storyboard generation using multi-agent workflow</p>
+        </header>
+
+        <main>
+            <!-- Input Section -->
+            <section id="input-section" class="card">
+                <h2>Scene Description</h2>
+                <form id="scene-form">
+                    <textarea 
+                        id="creative-prompt" 
+                        placeholder="Describe your scene... 
+
+Example:
+Create a tense interrogation scene in noir style. Two characters in a dimly lit room. Detective pressures suspect. Build tension through close-ups and shadows."
+                        rows="10"
+                        required
+                    ></textarea>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="max-iterations">Max Iterations</label>
+                            <select id="max-iterations">
+                                <option value="2">2 (Quick test)</option>
+                                <option value="3">3</option>
+                                <option value="5" selected>5 (Default)</option>
+                                <option value="8">8</option>
+                                <option value="10">10 (Thorough)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="llm-provider">LLM Provider</label>
+                            <select id="llm-provider">
+                                <option value="gemini">Gemini (Cloud)</option>
+                                <option value="local_llm">Ollama (Local)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="generate-btn">Generate Storyboard</button>
+                </form>
+            </section>
+
+            <!-- Status Section -->
+            <section id="status-section" class="card hidden">
+                <h2>Generation Progress</h2>
+                <div class="status-content">
+                    <div class="status-header">
+                        <span class="job-id">Job ID: <code id="job-id-display"></code></span>
+                        <span class="status-badge" id="status-badge">Pending</span>
+                    </div>
+                    
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    
+                    <div class="iteration-info">
+                        <p><strong>Current Iteration:</strong> <span id="current-iteration">0</span> / <span id="max-iteration-display">5</span></p>
+                    </div>
+
+                    <div id="iterations-list"></div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="results-section" class="card hidden">
+                <h2>Generated Storyboard</h2>
+                
+                <div class="result-summary">
+                    <div class="summary-item">
+                        <span class="label">Total Shots:</span>
+                        <span class="value" id="total-shots">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Iterations:</span>
+                        <span class="value" id="final-iterations">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Creative Score:</span>
+                        <span class="value" id="creative-score">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Technical Score:</span>
+                        <span class="value" id="technical-score">-</span>
+                    </div>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="brief">Creative Brief</button>
+                    <button class="tab-btn" data-tab="storyboard">Storyboard</button>
+                </div>
+
+                <div class="tab-content">
+                    <div id="brief-content" class="tab-pane active">
+                        <pre id="creative-brief-display"></pre>
+                    </div>
+                    <div id="storyboard-content" class="tab-pane">
+                        <div id="shots-container"></div>
+                    </div>
+                </div>
+
+                <button id="new-generation-btn" class="secondary-btn">Generate New Storyboard</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+</html>

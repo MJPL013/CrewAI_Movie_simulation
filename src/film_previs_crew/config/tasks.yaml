@@ -1,0 +1,99 @@
+creative_brief_task:
+  description: >
+    Analyze the director's initial creative prompt and develop a comprehensive
+    creative brief. Include:
+    1. Core Narrative: What story are we telling?
+    2. Emotional Tone: What should the audience feel?
+    3. Visual Style: Color palette, lighting mood, composition
+    4. Pacing: Rhythm and tempo
+    5. Key Moments: Critical story beats
+    6. Reference Points: Similar scenes from films (if applicable)
+    
+    Format as structured markdown. 300-800 words.
+  expected_output: >
+    Comprehensive creative brief in markdown with all required sections.
+  agent: director_agent
+
+storyboard_generation_task:
+  description: >
+    Based on the creative brief, generate a detailed storyboard. Each shot must include:
+    - Shot Number (001, 002, etc.)
+    - Shot Type (Wide, Medium, Close-up, etc.)
+    - Framing Description (composition, what's in frame)
+    - Action Description (what happens)
+    - Camera Movement (static, pan, dolly, etc.)
+    - Duration Estimate (seconds)
+    - Visual Notes (lighting, color, mood)
+    
+    IMPORTANT: If 'feedback' is provided in the input, this is a REVISION.
+    You must address the specific issues mentioned in the feedback while 
+    maintaining the core creative vision. Do not generate an entirely new 
+    storyboard - refine the existing approach based on the notes.
+    
+    Output ONLY valid JSON following this exact format:
+    {
+      "storyboard": [
+        {
+          "shot_number": "001",
+          "shot_type": "Wide Shot",
+          "framing_description": "detailed composition",
+          "action_description": "what happens in shot",
+          "camera_movement": "Static",
+          "duration_seconds": 5,
+          "visual_notes": "lighting and mood notes"
+        }
+      ],
+      "metadata": {
+        "total_shots": 5,
+        "revision_notes": "what was changed based on feedback"
+      }
+    }
+    
+    Generate 5-8 shots depending on scene complexity.
+  expected_output: >
+    Valid JSON array of storyboard shots. No other text.
+  agent: visualization_agent
+
+creative_review_task:
+  description: >
+    Review the storyboard from a creative perspective. Evaluate:
+    1. Alignment with Creative Vision
+    2. Emotional Impact
+    3. Visual Coherence
+    4. Narrative Clarity
+    5. Pacing
+    
+    Provide structured review as valid JSON:
+    {
+      "creative_score": 8,
+      "approved": true,
+      "strengths": ["strength 1", "strength 2"],
+      "revision_notes": ["specific feedback if score < 8"]
+    }
+    
+    Approval requires score ≥ 8. Be constructive and specific.
+  expected_output: >
+    JSON object with creative_score, approved, strengths, revision_notes.
+  agent: director_agent
+
+technical_review_task:
+  description: >
+    Evaluate storyboard for technical feasibility. Consider:
+    1. Camera/Equipment Requirements
+    2. Location/Set Complexity
+    3. Safety Concerns
+    4. Budget Implications
+    5. Timeline Feasibility
+    
+    Provide structured review as valid JSON:
+    {
+      "feasibility_score": 7,
+      "approved": true,
+      "constraints_flagged": ["constraint 1", "constraint 2"],
+      "alternative_suggestions": ["suggestion if score < 7"]
+    }
+    
+    Approval requires score ≥ 7. Be practical but supportive.
+  expected_output: >
+    JSON object with feasibility_score, approved, constraints_flagged, alternative_suggestions.
+  agent: technical_supervisor_agent

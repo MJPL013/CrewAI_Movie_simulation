@@ -1,0 +1,250 @@
+{
+  "films": [
+    {
+      "title": "Blade Runner 2049",
+      "director": "Denis Villeneuve",
+      "cinematographer": "Roger Deakins",
+      "year": 2017,
+      "styles": [
+        "noir",
+        "sci-fi",
+        "atmospheric"
+      ],
+      "notable_scenes": [
+        "Opening desert sequence",
+        "Wallace Corporation interior",
+        "Rooftop meeting"
+      ],
+      "visual_notes": "High contrast, orange/teal color grading, atmospheric lighting"
+    },
+    {
+      "title": "The Grand Budapest Hotel",
+      "director": "Wes Anderson",
+      "cinematographer": "Robert Yeoman",
+      "year": 2014,
+      "styles": [
+        "symmetrical",
+        "colorful",
+        "whimsical"
+      ],
+      "notable_scenes": [
+        "Lobby scenes",
+        "Chase sequences",
+        "Pastry shop"
+      ],
+      "visual_notes": "Perfectly symmetrical framing, pastel colors, wide shots"
+    },
+    {
+      "title": "Joker",
+      "director": "Todd Phillips",
+      "cinematographer": "Lawrence Sher",
+      "year": 2019,
+      "styles": [
+        "gritty",
+        "urban",
+        "psychological"
+      ],
+      "notable_scenes": [
+        "Subway scene",
+        "Talk show sequence",
+        "Staircase dance"
+      ],
+      "visual_notes": "Handheld camera, desaturated colors, close-ups"
+    },
+    {
+      "title": "Mad Max: Fury Road",
+      "director": "George Miller",
+      "cinematographer": "John Seale",
+      "year": 2015,
+      "styles": [
+        "action",
+        "high-energy",
+        "desert"
+      ],
+      "notable_scenes": [
+        "Chase sequences",
+        "Sandstorm",
+        "War rig battles"
+      ],
+      "visual_notes": "Fast cutting, warm color palette, dynamic camera movement"
+    },
+    {
+      "title": "Moonlight",
+      "director": "Barry Jenkins",
+      "cinematographer": "James Laxton",
+      "year": 2016,
+      "styles": [
+        "intimate",
+        "dramatic",
+        "emotional"
+      ],
+      "notable_scenes": [
+        "Beach scene",
+        "Diner conversation",
+        "Bathing sequence"
+      ],
+      "visual_notes": "Natural lighting, blue tones, close intimate framing"
+    }
+  ],
+  "techniques": [
+    {
+      "name": "Dutch Angle",
+      "description": "Tilted camera angle creating unease",
+      "used_in": [
+        "The Third Man",
+        "Battlefield Earth"
+      ],
+      "best_for": [
+        "tension",
+        "disorientation",
+        "psychological"
+      ]
+    },
+    {
+      "name": "Long Take",
+      "description": "Extended shot without cuts",
+      "used_in": [
+        "1917",
+        "Birdman",
+        "Children of Men"
+      ],
+      "best_for": [
+        "immersion",
+        "tension",
+        "showcasing choreography"
+      ]
+    },
+    {
+      "name": "Rack Focus",
+      "description": "Shift focus from foreground to background",
+      "used_in": [
+        "The Godfather",
+        "Jaws"
+      ],
+      "best_for": [
+        "revealing information",
+        "directing attention"
+      ]
+    },
+    {
+      "name": "Silhouette Shot",
+      "description": "Subject backlit creating shadow",
+      "used_in": [
+        "The Searchers",
+        "E.T."
+      ],
+      "best_for": [
+        "mystery",
+        "drama",
+        "iconic imagery"
+      ]
+    },
+    {
+      "name": "Overhead Shot",
+      "description": "Camera directly above subject",
+      "used_in": [
+        "Wes Anderson films",
+        "Breaking Bad"
+      ],
+      "best_for": [
+        "symmetry",
+        "vulnerability",
+        "god's eye view"
+      ]
+    }
+  ],
+  "lighting_styles": [
+    {
+      "name": "Chiaroscuro",
+      "description": "High contrast light and shadow",
+      "examples": [
+        "Film noir",
+        "The Godfather",
+        "Sin City"
+      ],
+      "mood": "dramatic, mysterious, tense",
+      "setup": "Single key light, no fill, deep shadows"
+    },
+    {
+      "name": "High Key",
+      "description": "Bright, even lighting with minimal shadows",
+      "examples": [
+        "Romantic comedies",
+        "Sitcoms"
+      ],
+      "mood": "cheerful, optimistic, safe",
+      "setup": "Multiple lights, soft fill, minimal shadows"
+    },
+    {
+      "name": "Low Key",
+      "description": "Mostly dark with selective lighting",
+      "examples": [
+        "Horror films",
+        "Thrillers",
+        "Film noir"
+      ],
+      "mood": "suspenseful, ominous, intimate",
+      "setup": "Minimal lighting, strong shadows, darkness dominant"
+    },
+    {
+      "name": "Natural Light",
+      "description": "Using available light sources",
+      "examples": [
+        "Terrence Malick films",
+        "The Revenant"
+      ],
+      "mood": "realistic, authentic, immersive",
+      "setup": "Window light, practical lamps, minimal artificial light"
+    },
+    {
+      "name": "Colored Lighting",
+      "description": "Using colored gels or LED",
+      "examples": [
+        "Blade Runner",
+        "Drive",
+        "Only God Forgives"
+      ],
+      "mood": "stylized, atmospheric, surreal",
+      "setup": "Colored lights, neon practicals, gels on lights"
+    }
+  ],
+  "color_palettes": [
+    {
+      "name": "Orange & Teal",
+      "description": "Warm skin tones with cool backgrounds",
+      "examples": [
+        "Transformers",
+        "Mad Max",
+        "Tron"
+      ],
+      "mood": "modern, blockbuster, cinematic"
+    },
+    {
+      "name": "Monochromatic",
+      "description": "Single color dominant",
+      "examples": [
+        "The Matrix (green)",
+        "Traffic (yellow/blue)"
+      ],
+      "mood": "stylized, thematic, focused"
+    },
+    {
+      "name": "Desaturated",
+      "description": "Muted, washed-out colors",
+      "examples": [
+        "Saving Private Ryan",
+        "The Road"
+      ],
+      "mood": "gritty, realistic, bleak"
+    },
+    {
+      "name": "Vibrant",
+      "description": "Highly saturated colors",
+      "examples": [
+        "Speed Racer",
+        "Scott Pilgrim"
+      ],
+      "mood": "energetic, fantastical, stylized"
+    }
+  ]
+}

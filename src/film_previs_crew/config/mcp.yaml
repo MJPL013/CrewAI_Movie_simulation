@@ -1,0 +1,75 @@
+mcp_server:
+  name: "film-previs-mcp"
+  transport: "stdio"  # or "sse" for HTTP Server-Sent Events
+  host: "localhost"
+  port: 3000
+
+mcp_client:
+  connection_timeout: 30
+  retry_attempts: 3
+  reconnect_delay: 5
+  
+tools:
+  memory:
+    enabled: true
+    storage_dir: "mcp_memory"
+    max_entries: 100
+    auto_cleanup: true
+    cleanup_threshold_days: 90
+  
+  production_db:
+    enabled: true
+    mock_mode: true  # Set false for real database connection
+    database_url: "${PRODUCTION_DB_URL}"
+  
+  reference_search:
+    enabled: true
+    api_key: "${REFERENCE_API_KEY}"
+    max_results: 10
+  
+  equipment_check:
+    enabled: true
+    cache_duration: 3600  # seconds
+  
+  location_data:
+    enabled: true
+    include_weather: true
+    weather_api_key: "${WEATHER_API_KEY}"
+  
+resources:
+  storyboard_history:
+    enabled: true
+    max_entries: 100
+    uri_pattern: "storyboard://history/{job_id}"
+  
+  equipment_catalog:
+    enabled: true
+    update_interval: 3600  # seconds
+    uri: "equipment://catalog"
+  
+  location_database:
+    enabled: true
+    update_interval: 86400  # 24 hours
+    uri: "location://database"
+
+prompts:
+  storyboard_templates:
+    enabled: true
+  
+  revision_prompts:
+    enabled: true
+  
+  feedback_templates:
+    enabled: true
+
+logging:
+  level: "INFO"
+  file: "logs/mcp.log"
+  max_size: 10485760  # 10MB
+  backup_count: 5
+
+performance:
+  enable_caching: true
+  cache_ttl: 3600
+  max_concurrent_requests: 10
+  request_timeout: 30

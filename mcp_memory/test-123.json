@@ -1,0 +1,29 @@
+{
+  "job_id": "test-123",
+  "creative_brief": "Test noir scene with detective",
+  "storyboard": {
+    "storyboard": [
+      {
+        "shot_number": "001"
+      }
+    ]
+  },
+  "feedback": {
+    "creative_score": 8,
+    "feasibility_score": 7
+  },
+  "entry": {
+    "job_id": "test-123",
+    "timestamp": "2025-10-04T23:26:27.169928",
+    "creative_brief_summary": "Test noir scene with detective",
+    "num_shots": 1,
+    "creative_score": 8,
+    "technical_score": 7,
+    "average_score": 7.5,
+    "tags": [
+      "noir"
+    ],
+    "metadata": {}
+  },
+  "stored_at": "2025-10-04T23:26:27.169928"
+}
